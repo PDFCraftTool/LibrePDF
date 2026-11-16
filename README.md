@@ -193,7 +193,7 @@ Most online and commercial PDF software suffer from severe limitations: **intrus
 ## 🚀 Quick Start & Installation
 
 ### Option 1: Download Pre-built Binaries (Recommended)
-Download the latest pre-compiled releases from our [**GitHub Releases**](https://github.com/your-username/librepdf/releases) page:
+Download the latest pre-compiled releases from our [**GitHub Releases**](https://github.com/PDFCraftTool/LibrePDF/releases) page:
 
 - **Windows**:
   - `LibrePDF Studio-x.x.x-win-x64.exe` (Portable Single-File, double-click to run)
